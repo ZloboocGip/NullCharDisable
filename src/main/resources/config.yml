@@ -1,0 +1,4 @@
+disabled-enchants:
+  MACE:
+    - wind_burst
+  ALL: []

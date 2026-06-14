@@ -1,0 +1,6 @@
+name: NullCharDisable
+version: '${version}'
+
+main: org.nooll.nullCharDisable.NullCharDisable
+api-version: '1.21.4'
+load: POSTWORLD
